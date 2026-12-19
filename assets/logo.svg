@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="starGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6FE3FF"/>
+      <stop offset="45%" stop-color="#7B82FF"/>
+      <stop offset="100%" stop-color="#E488FF"/>
+    </linearGradient>
+    <linearGradient id="rimGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF2B8"/>
+      <stop offset="100%" stop-color="#D7A8FF"/>
+    </linearGradient>
+  </defs>
+  <path d="M64 14 C67 45 83 61 114 64 C83 67 67 83 64 114 C61 83 45 67 14 64 C45 61 61 45 64 14 Z" fill="url(#starGrad)" stroke="url(#rimGrad)" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="96" cy="30" r="5" fill="#F6C86E"/>
+  <circle cx="32" cy="96" r="4" fill="#FF7EB6"/>
+</svg>

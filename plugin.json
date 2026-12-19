@@ -1,0 +1,13 @@
+{
+  "name": "gemini-starlight-theme",
+  "displayName": "Gemini 星光主题",
+  "description": "Paired Light & Dark Gemini Starlight UI theme for Google Antigravity with Home and softly frosted Chat wallpapers.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Latina-collab",
+    "url": "https://github.com/Latina-collab"
+  },
+  "homepage": "https://github.com/Latina-collab/gemini-starlight-theme",
+  "repository": "https://github.com/Latina-collab/gemini-starlight-theme",
+  "logo": "assets/logo.svg"
+}
